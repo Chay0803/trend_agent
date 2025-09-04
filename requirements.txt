@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+tqdm
+sentence-transformers
+google-play-scraper
+ollama
+python-dotenv
